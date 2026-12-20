@@ -1,0 +1,23 @@
+{
+  "name": "tria-backend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "nodemon app.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "formidable": "^3.5.4",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.13.2",
+    "nodemon": "^3.1.14"
+  }
+}
